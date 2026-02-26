@@ -1,7 +1,77 @@
 [
   { "id": 1, "name": "Laptop Pro", "category": "Electronics", "price": 2499 },
-  { "id": 2, "name": "Noise Cancelling Headphones", "category": "Electronics", "price": 399 },
-  { "id": 3, "name": "Ultra‑Wide Monitor", "category": "Electronics", "price": 999 },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 3,
+    "name": "Ultra-Wide Monitor",
+    "category": "Electronics",
+    "price": 999
+  },
   { "id": 4, "name": "Ergonomic Chair", "category": "Furniture", "price": 799 },
-  { "id": 5, "name": "Standing Desk", "category": "Furniture", "price": 1199 }
+  { "id": 5, "name": "Standing Desk", "category": "Furniture", "price": 1199 },
+  {
+    "id": 6,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 179
+  },
+  { "id": 7, "name": "Wireless Mouse", "category": "Electronics", "price": 79 },
+  { "id": 8, "name": "USB-C Hub", "category": "Electronics", "price": 59 },
+  { "id": 9, "name": "Webcam HD", "category": "Electronics", "price": 129 },
+  { "id": 10, "name": "Desk Lamp", "category": "Furniture", "price": 89 },
+  { "id": 11, "name": "Monitor Arm", "category": "Furniture", "price": 149 },
+  {
+    "id": 12,
+    "name": "Cable Management Kit",
+    "category": "Accessories",
+    "price": 29
+  },
+  { "id": 13, "name": "Laptop Stand", "category": "Accessories", "price": 49 },
+  {
+    "id": 14,
+    "name": "Portable SSD 1TB",
+    "category": "Electronics",
+    "price": 119
+  },
+  {
+    "id": 15,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 199
+  },
+  { "id": 16, "name": "Bookshelf", "category": "Furniture", "price": 349 },
+  { "id": 17, "name": "Whiteboard", "category": "Office", "price": 99 },
+  { "id": 18, "name": "Noise Machine", "category": "Office", "price": 49 },
+  { "id": 19, "name": "Footrest", "category": "Furniture", "price": 69 },
+  {
+    "id": 20,
+    "name": "Surge Protector",
+    "category": "Electronics",
+    "price": 39
+  },
+  {
+    "id": 21,
+    "name": "Drawing Tablet",
+    "category": "Electronics",
+    "price": 249
+  },
+  { "id": 22, "name": "Desk Organizer", "category": "Office", "price": 35 },
+  {
+    "id": 23,
+    "name": "Ergonomic Mouse Pad",
+    "category": "Accessories",
+    "price": 25
+  },
+  {
+    "id": 24,
+    "name": "Smart Power Strip",
+    "category": "Electronics",
+    "price": 45
+  },
+  { "id": 25, "name": "Filing Cabinet", "category": "Furniture", "price": 229 }
 ]

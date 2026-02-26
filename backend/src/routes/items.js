@@ -14,19 +14,28 @@ function readData() {
 router.get('/', (req, res, next) => {
   try {
     const data = readData();
-    const { limit, q } = req.query;
+    const { q, page = 1, limit = 20 } = req.query;
     let results = data;
 
     if (q) {
-      // Simple substring search (sub‑optimal)
-      results = results.filter(item => item.name.toLowerCase().includes(q.toLowerCase()));
+      const query = q.toLowerCase();
+      results = results.filter(item => item.name.toLowerCase().includes(query));
     }
 
-    if (limit) {
-      results = results.slice(0, parseInt(limit));
-    }
+    const total = results.length;
+    const pageNum = Math.max(1, parseInt(page));
+    const pageSize = Math.max(1, Math.min(100, parseInt(limit)));
+    const totalPages = Math.ceil(total / pageSize);
+    const start = (pageNum - 1) * pageSize;
+    const paginatedResults = results.slice(start, start + pageSize);
 
-    res.json(results);
+    res.json({
+      data: paginatedResults,
+      page: pageNum,
+      limit: pageSize,
+      total,
+      totalPages,
+    });
   } catch (err) {
     next(err);
   }
