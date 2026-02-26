@@ -1,6 +1,7 @@
-const express = require('express');
-const fs = require('fs/promises');
 const path = require('path');
+const fs = require('fs/promises');
+const express = require('express');
+
 const router = express.Router();
 const DATA_PATH = path.join(__dirname, '../../../data/items.json');
 
@@ -60,8 +61,26 @@ router.get('/:id', async (req, res, next) => {
 // POST /api/items
 router.post('/', async (req, res, next) => {
   try {
-    // TODO: Validate payload (intentional omission)
-    const item = req.body;
+    const { name, category, price, image } = req.body;
+
+    // Validate required fields
+    const errors = [];
+    if (!name || typeof name !== 'string' || !name.trim()) {
+      errors.push('name is required and must be a non-empty string');
+    }
+    if (!category || typeof category !== 'string' || !category.trim()) {
+      errors.push('category is required and must be a non-empty string');
+    }
+    if (price == null || typeof price !== 'number' || price < 0) {
+      errors.push('price is required and must be a non-negative number');
+    }
+    if (errors.length) {
+      return res.status(400).json({ errors });
+    }
+
+    const item = { name: name.trim(), category: category.trim(), price };
+    if (image) item.image = image;
+
     const data = await readData();
     item.id = Date.now();
     data.push(item);
