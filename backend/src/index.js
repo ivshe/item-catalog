@@ -8,9 +8,9 @@ const statsRouter = require('./routes/stats');
 
 const app = express();
 const PORT = parseInt(process.env.PORT, 10) || 4001;
-
+console.log(`http://localhost:${PORT}`);
 // Middleware
-app.use(cors({ origin: `http://localhost:${PORT}` }));
+app.use(cors({ origin: `http://localhost:3000` }));
 app.use(express.json());
 app.use(morgan('dev'));
 
