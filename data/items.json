@@ -1,77 +1,177 @@
 [
-  { "id": 1, "name": "Laptop Pro", "category": "Electronics", "price": 2499 },
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499,
+    "image": "https://loremflickr.com/200/200/laptop,computer"
+  },
   {
     "id": 2,
     "name": "Noise Cancelling Headphones",
     "category": "Electronics",
-    "price": 399
+    "price": 399,
+    "image": "https://loremflickr.com/200/200/headphones,audio"
   },
   {
     "id": 3,
     "name": "Ultra-Wide Monitor",
     "category": "Electronics",
-    "price": 999
+    "price": 999,
+    "image": "https://loremflickr.com/200/200/computer,monitor"
   },
-  { "id": 4, "name": "Ergonomic Chair", "category": "Furniture", "price": 799 },
-  { "id": 5, "name": "Standing Desk", "category": "Furniture", "price": 1199 },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799,
+    "image": "https://loremflickr.com/200/200/office,chair"
+  },
+  {
+    "id": 5,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 1199,
+    "image": "https://loremflickr.com/200/200/standing,desk"
+  },
   {
     "id": 6,
     "name": "Mechanical Keyboard",
     "category": "Electronics",
-    "price": 179
+    "price": 179,
+    "image": "https://loremflickr.com/200/200/mechanical,keyboard"
   },
-  { "id": 7, "name": "Wireless Mouse", "category": "Electronics", "price": 79 },
-  { "id": 8, "name": "USB-C Hub", "category": "Electronics", "price": 59 },
-  { "id": 9, "name": "Webcam HD", "category": "Electronics", "price": 129 },
-  { "id": 10, "name": "Desk Lamp", "category": "Furniture", "price": 89 },
-  { "id": 11, "name": "Monitor Arm", "category": "Furniture", "price": 149 },
+  {
+    "id": 7,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 79,
+    "image": "https://loremflickr.com/200/200/wireless,mouse"
+  },
+  {
+    "id": 8,
+    "name": "USB-C Hub",
+    "category": "Electronics",
+    "price": 59,
+    "image": "https://loremflickr.com/200/200/usb,hub"
+  },
+  {
+    "id": 9,
+    "name": "Webcam HD",
+    "category": "Electronics",
+    "price": 129,
+    "image": "https://loremflickr.com/200/200/webcam,camera"
+  },
+  {
+    "id": 10,
+    "name": "Desk Lamp",
+    "category": "Furniture",
+    "price": 89,
+    "image": "https://loremflickr.com/200/200/desk,lamp"
+  },
+  {
+    "id": 11,
+    "name": "Monitor Arm",
+    "category": "Furniture",
+    "price": 149,
+    "image": "https://loremflickr.com/200/200/monitor,arm,mount"
+  },
   {
     "id": 12,
     "name": "Cable Management Kit",
     "category": "Accessories",
-    "price": 29
+    "price": 29,
+    "image": "https://loremflickr.com/200/200/cable,management"
   },
-  { "id": 13, "name": "Laptop Stand", "category": "Accessories", "price": 49 },
+  {
+    "id": 13,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 49,
+    "image": "https://loremflickr.com/200/200/laptop,stand"
+  },
   {
     "id": 14,
     "name": "Portable SSD 1TB",
     "category": "Electronics",
-    "price": 119
+    "price": 119,
+    "image": "https://loremflickr.com/200/200/ssd,harddrive"
   },
   {
     "id": 15,
     "name": "Bluetooth Speaker",
     "category": "Electronics",
-    "price": 199
+    "price": 199,
+    "image": "https://loremflickr.com/200/200/bluetooth,speaker"
   },
-  { "id": 16, "name": "Bookshelf", "category": "Furniture", "price": 349 },
-  { "id": 17, "name": "Whiteboard", "category": "Office", "price": 99 },
-  { "id": 18, "name": "Noise Machine", "category": "Office", "price": 49 },
-  { "id": 19, "name": "Footrest", "category": "Furniture", "price": 69 },
+  {
+    "id": 16,
+    "name": "Bookshelf",
+    "category": "Furniture",
+    "price": 349,
+    "image": "https://loremflickr.com/200/200/bookshelf,furniture"
+  },
+  {
+    "id": 17,
+    "name": "Whiteboard",
+    "category": "Office",
+    "price": 99,
+    "image": "https://loremflickr.com/200/200/whiteboard,office"
+  },
+  {
+    "id": 18,
+    "name": "Noise Machine",
+    "category": "Office",
+    "price": 49,
+    "image": "https://loremflickr.com/200/200/white,noise,machine"
+  },
+  {
+    "id": 19,
+    "name": "Footrest",
+    "category": "Furniture",
+    "price": 69,
+    "image": "https://loremflickr.com/200/200/footrest,ergonomic"
+  },
   {
     "id": 20,
     "name": "Surge Protector",
     "category": "Electronics",
-    "price": 39
+    "price": 39,
+    "image": "https://loremflickr.com/200/200/surge,protector,power"
   },
   {
     "id": 21,
     "name": "Drawing Tablet",
     "category": "Electronics",
-    "price": 249
+    "price": 249,
+    "image": "https://loremflickr.com/200/200/drawing,tablet"
   },
-  { "id": 22, "name": "Desk Organizer", "category": "Office", "price": 35 },
+  {
+    "id": 22,
+    "name": "Desk Organizer",
+    "category": "Office",
+    "price": 35,
+    "image": "https://loremflickr.com/200/200/desk,organizer"
+  },
   {
     "id": 23,
     "name": "Ergonomic Mouse Pad",
     "category": "Accessories",
-    "price": 25
+    "price": 25,
+    "image": "https://loremflickr.com/200/200/mousepad,ergonomic"
   },
   {
     "id": 24,
     "name": "Smart Power Strip",
     "category": "Electronics",
-    "price": 45
+    "price": 45,
+    "image": "https://loremflickr.com/200/200/power,strip,smart"
   },
-  { "id": 25, "name": "Filing Cabinet", "category": "Furniture", "price": 229 }
+  {
+    "id": 25,
+    "name": "Filing Cabinet",
+    "category": "Furniture",
+    "price": 229,
+    "image": "https://loremflickr.com/200/200/filing,cabinet,office"
+  }
 ]

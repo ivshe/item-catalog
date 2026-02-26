@@ -1,6 +1,9 @@
 import React, { useEffect, useState, useCallback } from "react";
 import { useData } from "../state/DataContext";
 import { Link } from "react-router-dom";
+import { List } from "react-window";
+
+const ROW_HEIGHT = 64;
 
 function Items() {
   const { items, pagination, fetchItems } = useData();
@@ -34,6 +37,33 @@ function Items() {
     setPage(1);
   };
 
+  const ItemRow = ({ index, items: rowItems, style }) => {
+    const item = rowItems[index];
+    return (
+      <div
+        style={{
+          ...style,
+          display: "flex",
+          alignItems: "center",
+          gap: 12,
+          padding: "0 4px",
+          boxSizing: "border-box",
+        }}
+      >
+        <img
+          src={item.image}
+          alt={item.name}
+          width={48}
+          height={48}
+          style={{ borderRadius: 6, objectFit: "cover", flexShrink: 0 }}
+        />
+        <Link to={"/items/" + item.id}>{item.name}</Link>
+      </div>
+    );
+  };
+
+  const listHeight = Math.min(items?.length * ROW_HEIGHT || 0, 600);
+
   return (
     <div>
       <div style={{ marginBottom: 16 }}>
@@ -49,13 +79,13 @@ function Items() {
       {!items || items.length === 0 ? (
         <p>No items found.</p>
       ) : (
-        <ul>
-          {items.map((item) => (
-            <li key={item.id}>
-              <Link to={"/items/" + item.id}>{item.name}</Link>
-            </li>
-          ))}
-        </ul>
+        <List
+          defaultHeight={listHeight}
+          rowCount={items.length}
+          rowHeight={ROW_HEIGHT}
+          rowComponent={ItemRow}
+          rowProps={{ items }}
+        />
       )}
 
       <div
